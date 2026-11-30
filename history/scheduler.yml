@@ -1,7 +1,7 @@
 url: $STATUS_JSON_BASE/scheduler.json
 status: up
 code: 200
-responseTime: 143
-lastUpdated: 2026-11-29T03:22:42.647Z
+responseTime: 19
+lastUpdated: 2026-11-30T03:50:00.725Z
 startTime: 2026-09-02T12:17:01.233Z
 generator: Upptime <https://github.com/upptime/upptime>
