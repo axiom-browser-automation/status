@@ -1,7 +1,7 @@
 url: $STATUS_JSON_BASE/extension.json
 status: up
 code: 200
-responseTime: 24
-lastUpdated: 2026-11-30T03:50:00.587Z
+responseTime: 228
+lastUpdated: 2026-12-01T11:19:32.361Z
 startTime: 2026-09-02T12:17:00.768Z
 generator: Upptime <https://github.com/upptime/upptime>
