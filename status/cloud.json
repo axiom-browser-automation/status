@@ -1,1 +1,1 @@
-{"service":"cloud","generatedAt":"2026-12-03T14:18:42.602Z","status":"down","note":"the monitor's scan named no fleet: it did not start, or its log is cut short","healthy":132,"total":132,"pct":100}
+{"service":"cloud","generatedAt":"2026-12-03T14:20:33.628Z","status":"up","healthy":132,"total":133,"pct":99.2}
