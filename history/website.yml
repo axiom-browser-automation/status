@@ -1,7 +1,7 @@
 url: $STATUS_JSON_BASE/website.json
 status: up
 code: 200
-responseTime: 142
-lastUpdated: 2026-12-02T17:55:22.353Z
+responseTime: 129
+lastUpdated: 2026-12-03T21:53:30.029Z
 startTime: 2026-09-02T12:16:59.420Z
 generator: Upptime <https://github.com/upptime/upptime>
