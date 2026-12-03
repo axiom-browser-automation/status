@@ -22,19 +22,19 @@
     "url": "$STATUS_JSON_BASE/cloud.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cloud",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 127,
-    "timeDay": 156,
-    "timeWeek": 111,
-    "timeMonth": 125,
+    "timeDay": 131,
+    "timeWeek": 107,
+    "timeMonth": 124,
     "timeYear": 127,
     "dailyMinutesDown": {
-      "2026-12-03": 0
+      "2026-12-03": 2
     }
   },
   {
