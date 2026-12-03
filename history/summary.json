@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 119,
-    "timeDay": 142,
-    "timeWeek": 114,
+    "timeDay": 129,
+    "timeWeek": 116,
     "timeMonth": 119,
     "timeYear": 119,
     "dailyMinutesDown": {}
@@ -24,18 +24,16 @@
     "slug": "cloud",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 127,
-    "timeDay": 131,
-    "timeWeek": 107,
+    "timeDay": 122,
+    "timeWeek": 110,
     "timeMonth": 124,
     "timeYear": 127,
-    "dailyMinutesDown": {
-      "2026-12-03": 2
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "CDP",
@@ -50,8 +48,8 @@
     "uptimeYear": "99.87%",
     "time": 108,
     "timeDay": 141,
-    "timeWeek": 106,
-    "timeMonth": 117,
+    "timeWeek": 111,
+    "timeMonth": 118,
     "timeYear": 108,
     "dailyMinutesDown": {
       "2026-09-22": 178
@@ -69,9 +67,9 @@
     "uptimeMonth": "99.70%",
     "uptimeYear": "99.07%",
     "time": 110,
-    "timeDay": 138,
-    "timeWeek": 122,
-    "timeMonth": 114,
+    "timeDay": 131,
+    "timeWeek": 124,
+    "timeMonth": 115,
     "timeYear": 110,
     "dailyMinutesDown": {
       "2026-09-22": 20,
@@ -98,8 +96,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 128,
-    "timeDay": 146,
-    "timeWeek": 100,
+    "timeDay": 150,
+    "timeWeek": 107,
     "timeMonth": 130,
     "timeYear": 128,
     "dailyMinutesDown": {}
