@@ -1,1 +1,8 @@
-{"service":"cloud","generatedAt":"2026-12-04T19:48:40.537Z","status":"up","healthy":132,"total":132,"pct":100}
+{
+  "service": "cloud",
+  "generatedAt": "2026-12-04T19:48:40.537Z",
+  "status": "stale",
+  "healthy": 132,
+  "total": 132,
+  "pct": 100
+}

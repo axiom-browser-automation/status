@@ -1,1 +1,5 @@
-{"service":"website","generatedAt":"2026-12-04T19:48:40.537Z","status":"up"}
+{
+  "service": "website",
+  "generatedAt": "2026-12-04T19:48:40.537Z",
+  "status": "stale"
+}
