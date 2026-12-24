@@ -64,9 +64,9 @@
     "slug": "extension",
     "status": "up",
     "uptime": "99.24%",
-    "uptimeDay": "99.43%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
     "time": 111,
     "timeDay": 115,
@@ -83,8 +83,7 @@
       "2026-10-23": 20,
       "2026-11-04": 20,
       "2026-11-09": 90,
-      "2026-11-10": 20,
-      "2026-12-24": 8
+      "2026-11-10": 20
     }
   },
   {
@@ -92,17 +91,19 @@
     "url": "$STATUS_JSON_BASE/scheduler.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "scheduler",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 128,
-    "timeDay": 233,
-    "timeWeek": 129,
-    "timeMonth": 117,
-    "timeYear": 128,
-    "dailyMinutesDown": {}
+    "time": 127,
+    "timeDay": 131,
+    "timeWeek": 117,
+    "timeMonth": 112,
+    "timeYear": 127,
+    "dailyMinutesDown": {
+      "2026-12-24": 0
+    }
   }
 ]
