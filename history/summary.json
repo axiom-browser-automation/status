@@ -62,14 +62,14 @@
     "url": "$STATUS_JSON_BASE/extension.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "extension",
-    "status": "down",
+    "status": "up",
     "uptime": "99.24%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.43%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.24%",
     "time": 111,
-    "timeDay": 110,
+    "timeDay": 115,
     "timeWeek": 122,
     "timeMonth": 119,
     "timeYear": 111,
@@ -84,7 +84,7 @@
       "2026-11-04": 20,
       "2026-11-09": 90,
       "2026-11-10": 20,
-      "2026-12-24": 0
+      "2026-12-24": 8
     }
   },
   {
