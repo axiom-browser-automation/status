@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 121,
-    "timeDay": 146,
-    "timeWeek": 148,
-    "timeMonth": 126,
+    "timeDay": 104,
+    "timeWeek": 138,
+    "timeMonth": 125,
     "timeYear": 121,
     "dailyMinutesDown": {}
   },
@@ -29,8 +29,8 @@
     "uptimeMonth": "99.86%",
     "uptimeYear": "99.96%",
     "time": 127,
-    "timeDay": 147,
-    "timeWeek": 140,
+    "timeDay": 125,
+    "timeWeek": 136,
     "timeMonth": 118,
     "timeYear": 127,
     "dailyMinutesDown": {
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 109,
-    "timeDay": 103,
+    "timeDay": 132,
     "timeWeek": 125,
-    "timeMonth": 116,
+    "timeMonth": 117,
     "timeYear": 109,
     "dailyMinutesDown": {
       "2026-09-22": 178
@@ -69,9 +69,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
     "time": 111,
-    "timeDay": 115,
-    "timeWeek": 122,
-    "timeMonth": 119,
+    "timeDay": 95,
+    "timeWeek": 121,
+    "timeMonth": 120,
     "timeYear": 111,
     "dailyMinutesDown": {
       "2026-09-22": 20,
@@ -92,18 +92,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "scheduler",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 127,
-    "timeDay": 131,
+    "timeDay": 97,
     "timeWeek": 118,
-    "timeMonth": 113,
+    "timeMonth": 114,
     "timeYear": 127,
-    "dailyMinutesDown": {
-      "2026-12-24": 10
-    }
+    "dailyMinutesDown": {}
   }
 ]
