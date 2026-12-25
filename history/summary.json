@@ -42,17 +42,17 @@
     "url": "$STATUS_JSON_BASE/cdp.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cdp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 109,
-    "timeDay": 132,
-    "timeWeek": 125,
-    "timeMonth": 118,
-    "timeYear": 109,
+    "time": 108,
+    "timeDay": 80,
+    "timeWeek": 113,
+    "timeMonth": 114,
+    "timeYear": 108,
     "dailyMinutesDown": {
       "2026-09-22": 178
     }
@@ -63,11 +63,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "extension",
     "status": "up",
-    "uptime": "99.24%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.24%",
+    "uptime": "99.25%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.25%",
     "time": 110,
     "timeDay": 81,
     "timeWeek": 106,
@@ -83,8 +83,7 @@
       "2026-10-23": 20,
       "2026-11-04": 20,
       "2026-11-09": 90,
-      "2026-11-10": 20,
-      "2026-12-25": 10
+      "2026-11-10": 20
     }
   },
   {
@@ -93,18 +92,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "scheduler",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.34%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 125,
     "timeDay": 81,
     "timeWeek": 103,
     "timeMonth": 108,
     "timeYear": 125,
-    "dailyMinutesDown": {
-      "2026-12-25": 10
-    }
+    "dailyMinutesDown": {}
   }
 ]
