@@ -6,8 +6,8 @@
     "slug": "website",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 120,
@@ -15,9 +15,7 @@
     "timeWeek": 130,
     "timeMonth": 122,
     "timeYear": 120,
-    "dailyMinutesDown": {
-      "2026-12-26": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Cloud",
@@ -51,7 +49,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 108,
-    "timeDay": 83,
+    "timeDay": 84,
     "timeWeek": 113,
     "timeMonth": 109,
     "timeYear": 108,
@@ -64,16 +62,16 @@
     "url": "$STATUS_JSON_BASE/extension.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "extension",
-    "status": "up",
-    "uptime": "99.25%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.26%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.25%",
+    "uptimeYear": "99.26%",
     "time": 109,
-    "timeDay": 55,
-    "timeWeek": 105,
-    "timeMonth": 110,
+    "timeDay": 44,
+    "timeWeek": 100,
+    "timeMonth": 106,
     "timeYear": 109,
     "dailyMinutesDown": {
       "2026-09-22": 20,
@@ -85,7 +83,8 @@
       "2026-10-23": 20,
       "2026-11-04": 20,
       "2026-11-09": 90,
-      "2026-11-10": 20
+      "2026-11-10": 20,
+      "2026-12-26": 0
     }
   },
   {
@@ -100,7 +99,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 122,
-    "timeDay": 72,
+    "timeDay": 76,
     "timeWeek": 95,
     "timeMonth": 99,
     "timeYear": 122,
