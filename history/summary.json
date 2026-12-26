@@ -4,18 +4,20 @@
     "url": "$STATUS_JSON_BASE/website.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 120,
-    "timeDay": 73,
-    "timeWeek": 141,
-    "timeMonth": 125,
-    "timeYear": 120,
-    "dailyMinutesDown": {}
+    "time": 119,
+    "timeDay": 53,
+    "timeWeek": 128,
+    "timeMonth": 120,
+    "timeYear": 119,
+    "dailyMinutesDown": {
+      "2026-12-26": 1
+    }
   },
   {
     "name": "Cloud",
@@ -92,18 +94,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "scheduler",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.34%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 122,
     "timeDay": 72,
     "timeWeek": 95,
     "timeMonth": 99,
     "timeYear": 122,
-    "dailyMinutesDown": {
-      "2026-12-26": 10
-    }
+    "dailyMinutesDown": {}
   }
 ]
