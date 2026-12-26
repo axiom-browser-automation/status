@@ -69,7 +69,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.25%",
     "time": 109,
-    "timeDay": 68,
+    "timeDay": 55,
     "timeWeek": 105,
     "timeMonth": 110,
     "timeYear": 109,
@@ -91,19 +91,19 @@
     "url": "$STATUS_JSON_BASE/scheduler.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "scheduler",
-    "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
-    "time": 123,
-    "timeDay": 75,
-    "timeWeek": 98,
-    "timeMonth": 102,
-    "timeYear": 123,
+    "status": "down",
+    "uptime": "100.00%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 122,
+    "timeDay": 69,
+    "timeWeek": 94,
+    "timeMonth": 99,
+    "timeYear": 122,
     "dailyMinutesDown": {
-      "2026-12-26": 10
+      "2026-12-26": 0
     }
   }
 ]
