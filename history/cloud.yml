@@ -1,7 +1,7 @@
 url: $STATUS_JSON_BASE/cloud.json
-status: down
-code: 503
-responseTime: 28
-lastUpdated: 2026-12-27T20:19:25.302Z
+status: up
+code: 200
+responseTime: 123
+lastUpdated: 2026-12-27T20:29:18.120Z
 startTime: 2026-09-02T12:16:59.836Z
 generator: Upptime <https://github.com/upptime/upptime>
