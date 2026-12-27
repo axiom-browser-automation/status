@@ -42,19 +42,20 @@
     "url": "$STATUS_JSON_BASE/cdp.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cdp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 108,
-    "timeDay": 109,
-    "timeWeek": 111,
-    "timeMonth": 109,
+    "timeDay": 90,
+    "timeWeek": 106,
+    "timeMonth": 106,
     "timeYear": 108,
     "dailyMinutesDown": {
-      "2026-09-22": 178
+      "2026-09-22": 178,
+      "2026-12-27": 0
     }
   },
   {
@@ -63,11 +64,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "extension",
     "status": "up",
-    "uptime": "99.25%",
-    "uptimeDay": "99.35%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.25%",
+    "uptime": "99.26%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.26%",
     "time": 108,
     "timeDay": 59,
     "timeWeek": 85,
@@ -83,8 +84,7 @@
       "2026-10-23": 20,
       "2026-11-04": 20,
       "2026-11-09": 90,
-      "2026-11-10": 20,
-      "2026-12-27": 9
+      "2026-11-10": 20
     }
   },
   {
