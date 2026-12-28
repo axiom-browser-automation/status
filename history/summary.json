@@ -5,19 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "website",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 118,
     "timeDay": 66,
     "timeWeek": 101,
     "timeMonth": 114,
     "timeYear": 118,
-    "dailyMinutesDown": {
-      "2026-12-27": 10
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Cloud",
@@ -26,9 +24,9 @@
     "slug": "cloud",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.34%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.86%",
     "uptimeYear": "99.96%",
     "time": 124,
     "timeDay": 63,
@@ -36,8 +34,7 @@
     "timeMonth": 107,
     "timeYear": 124,
     "dailyMinutesDown": {
-      "2026-12-04": 60,
-      "2026-12-27": 10
+      "2026-12-04": 60
     }
   },
   {
@@ -45,20 +42,20 @@
     "url": "$STATUS_JSON_BASE/cdp.json",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cdp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "99.35%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 108,
-    "timeDay": 102,
-    "timeWeek": 107,
-    "timeMonth": 106,
-    "timeYear": 108,
+    "time": 107,
+    "timeDay": 97,
+    "timeWeek": 104,
+    "timeMonth": 104,
+    "timeYear": 107,
     "dailyMinutesDown": {
       "2026-09-22": 178,
-      "2026-12-27": 9
+      "2026-12-28": 0
     }
   },
   {
